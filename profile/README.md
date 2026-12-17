@@ -34,7 +34,7 @@ The JavaScript SDKs are on npm under [`@squasher-ai`](https://www.npmjs.com/org/
 ## Links
 
 [Website](https://squasher.ai) · [Docs](https://docs.squasher.ai) ·
-[Changelog](https://squasher.ai/changelog) · [Status](https://status.squasher.ai) ·
+[Status](https://status.squasher.ai) ·
 [X](https://x.com/SquasherAI)
 
 Support: support@squasher.ai. Security reports: [squasher.ai/contact](https://squasher.ai/contact).
